@@ -1,0 +1,12 @@
+{
+  "name": "netrecon",
+  "version": "0.1.0",
+  "description": "Network reconnaissance tool",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["security", "network", "recon"],
+  "author": "",
+  "license": "MIT"
+}
