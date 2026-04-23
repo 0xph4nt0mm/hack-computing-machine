@@ -13,4 +13,11 @@ npm install
 ```
 
 ## Usage
-Coming soon...
+```bash
+npm start <target-ip>
+```
+
+## Features in Development
+- Service enumeration
+- Banner grabbing
+- Vulnerability detection
