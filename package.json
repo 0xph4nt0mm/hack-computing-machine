@@ -5,9 +5,10 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "test": "echo \"No tests yet\" && exit 0"
+    "test": "echo \"No tests yet\" && exit 0",
+    "scan": "node index.js"
   },
-  "keywords": ["security", "network", "recon"],
+  "keywords": ["security", "network", "recon", "pentesting", "scanner"],
   "author": "",
   "license": "MIT"
 }
