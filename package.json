@@ -1,10 +1,11 @@
 {
   "name": "netrecon",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Network reconnaissance tool",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "test": "echo \"No tests yet\" && exit 0"
   },
   "keywords": ["security", "network", "recon"],
   "author": "",

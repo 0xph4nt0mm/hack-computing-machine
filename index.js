@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-console.log('NetRecon v0.2.0');
+console.log('NetRecon v0.3.0');
 console.log('Network Reconnaissance Tool');
 console.log('==========================\n');
 
