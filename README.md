@@ -2,6 +2,8 @@
 
 A lightweight network scanning and enumeration utility for security research.
 
+**Version 1.0.0 - Production Ready**
+
 ## Features
 - Port scanning
 - Service detection
